@@ -35,6 +35,7 @@ A web app that reads how you're feeling from your text or voice and recommends S
 **Data:** pandas · NumPy · matplotlib · Jupyter
 **Web:** Flask
 **Tools:** Git & GitHub · VS Code
+SQL (MySQL), Power BI, Excel
 
 <!--
 Optional: GitHub stats card. Uncomment to show it.
