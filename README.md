@@ -16,14 +16,16 @@ A data visualization study of 275 years of emissions data. It shows that the "bi
 
 <a href="https://github.com/iizzaa/co2-responsibility-analysis"><img src="https://raw.githubusercontent.com/iizzaa/co2-responsibility-analysis/main/figures/fig3_rank_slope.png" width="600" alt="Slope chart showing how country CO₂ rankings change by measure"></a>
 
+### 💳 [Credit Card Default Analysis](https://github.com/iizzaa/credit-card-default-analysis)
+An analysis of 30,000 credit card clients that looks at which repayment patterns go with default. It's built as a modular Python pipeline: data loading and quality checks, cleaning and feature engineering, statistical summaries, and 9 charts. The strongest signal: clients with no late months defaulted 11.7% of the time, compared with 70.3% for clients who were late in all six months.
+`Python` `pandas` `NumPy` `matplotlib` `Data cleaning` `EDA`
+
+<a href="https://github.com/iizzaa/credit-card-default-analysis"><img src="https://raw.githubusercontent.com/iizzaa/credit-card-default-analysis/main/fig7_default_vs_delays.png" width="500" alt="Bar chart: default rate rises with the number of months with a payment delay"></a>
+
 ### 🎵 [Mood-to-Music](https://github.com/ssaniaaa/mood-to-music) (hackathon project)
 A web app that reads how you're feeling from your text or voice and recommends Spotify playlists to match, in six languages. Built by a team of four.
 **My part:** the sign-up and sign-in flow (form validation, password rules, session handling, and redirecting users once they're signed in).
 `Python` `Flask` `JavaScript` `HTML/CSS` `Spotify Web API` `Firebase Auth`
-
-### 🐍 [Python Fundamentals](https://github.com/iizzaa/python-fundamentals)
-Seven command-line programs from my intro CS course, cleaned up and tested. The highlight is an **Exam Study Prioritizer** that ranks courses by grade, exam weight and exam date, then writes a CSV study plan.
-`Python` `csv` `pytest`
 
 ---
 
@@ -31,7 +33,7 @@ Seven command-line programs from my intro CS course, cleaned up and tested. The 
 
 **Languages:** Python · JavaScript · HTML/CSS
 **Data:** pandas · NumPy · matplotlib · Jupyter
-**Python:** pytest · Flask
+**Web:** Flask
 **Tools:** Git & GitHub · VS Code
 
 <!--
