@@ -2,15 +2,15 @@
 
 I'm a **Data Science student at Mount Royal University** in Calgary. I like building small, useful tools with Python and turning messy data into something people can act on.
 
-🔍 **Currently:** looking for internship opportunities in data and software
+🔍 **Currently:** looking for internship opportunities in data science and related fields
 
-📫 **Reach me:** iansa471@mtroyal.ca · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
+📫 **Reach me:** ixxaansar@gmail.com · [LinkedIn](https://www.linkedin.com/in/izza-ansar/)
 
 ---
 
 ## 🛠️ Projects
 
-### 🎵 [Mood-to-Music](https://github.com/ssaniaaa/mood-to-music) (team project)
+### 🎵 [Mood-to-Music](https://github.com/ssaniaaa/mood-to-music) (Hyckathon project)
 A web app that reads how you're feeling from your text or voice and recommends Spotify playlists to match, in six languages. Built by a team of four.
 **My part:** the sign-up and sign-in flow (form validation, password rules, session handling, and redirecting users once they're signed in).
 `Python` `Flask` `JavaScript` `HTML/CSS` `Spotify Web API` `Firebase Auth`
