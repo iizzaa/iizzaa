@@ -10,7 +10,13 @@ I'm a **Data Science student at Mount Royal University** in Calgary. I like buil
 
 ## 🛠️ Projects
 
-### 🎵 [Mood-to-Music](https://github.com/ssaniaaa/mood-to-music) (Hyckathon project)
+### 🌍 [Who Is Responsible for Global CO₂ Emissions?](https://github.com/iizzaa/co2-responsibility-analysis)
+A data visualization study of 275 years of emissions data. It shows that the "biggest polluter" depends on how you measure: China leads today, the US leads in history, and India drops to last per person. It also finds that 20 of 24 wealthy countries cut CO₂ while their economies grew. The 9 charts are designed for general readers, with before-and-after redesigns.
+`Python` `pandas` `matplotlib` `Jupyter` `Data storytelling`
+
+<a href="https://github.com/iizzaa/co2-responsibility-analysis"><img src="https://raw.githubusercontent.com/iizzaa/co2-responsibility-analysis/main/figures/fig3_rank_slope.png" width="600" alt="Slope chart showing how country CO₂ rankings change by measure"></a>
+
+### 🎵 [Mood-to-Music](https://github.com/ssaniaaa/mood-to-music) (hackathon project)
 A web app that reads how you're feeling from your text or voice and recommends Spotify playlists to match, in six languages. Built by a team of four.
 **My part:** the sign-up and sign-in flow (form validation, password rules, session handling, and redirecting users once they're signed in).
 `Python` `Flask` `JavaScript` `HTML/CSS` `Spotify Web API` `Firebase Auth`
@@ -24,7 +30,8 @@ Seven command-line programs from my intro CS course, cleaned up and tested. The 
 ## 🧰 Tools I use
 
 **Languages:** Python · JavaScript · HTML/CSS
-**Python:** Jupyter · pytest · Flask
+**Data:** pandas · NumPy · matplotlib · Jupyter
+**Python:** pytest · Flask
 **Tools:** Git & GitHub · VS Code
 
 <!--
