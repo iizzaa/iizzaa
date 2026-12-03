@@ -10,6 +10,12 @@ I'm a **Data Science student at Mount Royal University** in Calgary. I like buil
 
 ## 🛠️ Projects
 
+### 🏗️ [Calgary Building Permits: Power BI Report](https://github.com/iizzaa/calgary-building-permits-powerbi)
+A 5-page Power BI report on ten years of City of Calgary open data: 222,813 building permits, $63.6B in estimated construction and 168K housing units. It covers housing supply, where the city is growing, how long permits take to issue, and where construction money goes. Built on a star schema with a role-playing date table and 40+ DAX measures, including like-for-like year-over-year for a partial year. Key findings: housing units grew 2.5× from 2016 to 2024, and permits now take 2–3× longer to issue than before 2020.
+`Power BI` `DAX` `Power Query` `Data modelling` `Python` `pandas`
+
+<a href="https://github.com/iizzaa/calgary-building-permits-powerbi"><img src="https://raw.githubusercontent.com/iizzaa/calgary-building-permits-powerbi/main/screenshots/01-overview.png" width="600" alt="Overview page of the Calgary building permits Power BI report: KPI cards, monthly permit trend and top communities"></a>
+
 ### 🌍 [Who Is Responsible for Global CO₂ Emissions?](https://github.com/iizzaa/co2-responsibility-analysis)
 A data visualization study of 275 years of emissions data. It shows that the "biggest polluter" depends on how you measure: China leads today, the US leads in history, and India drops to last per person. It also finds that 20 of 24 wealthy countries cut CO₂ while their economies grew. The 9 charts are designed for general readers, with before-and-after redesigns.
 `Python` `pandas` `matplotlib` `Jupyter` `Data storytelling`
@@ -31,11 +37,10 @@ A web app that reads how you're feeling from your text or voice and recommends S
 
 ## 🧰 Tools I use
 
-**Languages:** Python · JavaScript · HTML/CSS
-**Data:** pandas · NumPy · matplotlib · Jupyter
+**Languages:** Python · SQL (MySQL) · DAX · JavaScript · HTML/CSS
+**Data & BI:** Power BI · Power Query · Excel · pandas · NumPy · matplotlib · Jupyter
 **Web:** Flask
 **Tools:** Git & GitHub · VS Code
-SQL (MySQL), Power BI, Excel
 
 <!--
 Optional: GitHub stats card. Uncomment to show it.
